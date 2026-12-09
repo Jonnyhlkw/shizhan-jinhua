@@ -36,3 +36,7 @@ Battle-Tested Evolution is an agent self-improvement method driven by real corre
 ## License
 
 MIT
+
+## 姊妹项目
+
+- [free-node-fleet](https://github.com/hj6098438/free-node-fleet)：免费住宅出口筛选 + 云平台中转入口舰队
